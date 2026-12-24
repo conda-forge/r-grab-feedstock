@@ -3,7 +3,7 @@
 
 package:
   name: r-grab
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 34e9a9223366d76d065c942b1e749a1cdb9c16a4622503d11a975059567b146b
 
 build:
-  number: 0
+  number: 1
   skip: true  # [win]
   rpaths:
     - lib/R/lib/
